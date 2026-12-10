@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi, I'm Michał Padula
 
-<!--
-**papijakub482-bot/papijakub482-bot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Freelance **AI Content Evaluator**, **EN-PL Localizer**, and **Audio/Video QA** contributor based in Poland, with hands-on experience in Python data pipelines, workflow automation, and structured data validation.
 
-Here are some ideas to get you started:
+#### Focus Areas
+- **AI Content Evaluation & RLHF:** Evaluating LLM outputs, following detailed annotation rubrics, and identifying edge cases across text, audio, and video datasets.
+- **English-to-Polish Localization & Transcription:** Natural EN–PL translation/localization, verbatim transcription, speaker diarization, and linguistic quality checks (Native Polish, C1 English with EF SET C2 reading score).
+- **Data QA & Workflow Automation:** Building lightweight Python scripts and local automation workflows (Docker, n8n) for parsing, filtering, and validating structured datasets (JSON, CSV, EML).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Tools & Environment
+`Python` · `Git` · `Linux (Ubuntu)` · `Docker` · `n8n` · `Reaper` · `JSON / CSV`
+
+#### Connect
+- [LinkedIn](https://www.linkedin.com/in/michał-padula-3a75443a3/)
